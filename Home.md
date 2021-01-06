@@ -1,4 +1,4 @@
-Seja-bem vida(o) Eletrônica Girls wiki de procedimentos!
+Seja bem-vinda(o) Eletrônica Girls wiki de procedimentos!
 
  - Procedimentos da criação de repositórios dos grupos de estudos
 
