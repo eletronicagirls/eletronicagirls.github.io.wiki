@@ -10,5 +10,9 @@ Cada encontro deve gerar uma nova pasta com o padrão **dia-mês-ano**, sendo de
 
 O repositório será liberado acesso a todas que participa do grupo de estudo.
 
+veja um exemplo a organização das pasta das participantes.
+
+![imagem com os nomes das pasta das participantes -  Tela do repositório do grupo](https://raw.githubusercontent.com/eletronicagirls/eletronicagirls.github.io/main/img/pro-ge-pasta-participantes.png)
+
 ---
 Editado no dia 07 jan 2021
